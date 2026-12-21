@@ -1,0 +1,28 @@
+{
+  "project": "示例：皮带输送线控制",
+  "supply": {
+    "voltage": 380,
+    "control_voltage": 220,
+    "transformer_kva": 200,
+    "uk": 0.06
+  },
+  "motors": [
+    {
+      "tag": "M1",
+      "kw": 7.5,
+      "start": "star-delta",
+      "reverse": false,
+      "cable_m": 60,
+      "heavy": false,
+      "note": "主传动，星三角启动"
+    },
+    {
+      "tag": "M2",
+      "kw": 2.2,
+      "start": "dol-rev",
+      "reverse": true,
+      "cable_m": 25,
+      "note": "给料机，需正反转"
+    }
+  ]
+}
